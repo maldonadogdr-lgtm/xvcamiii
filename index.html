@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invitación 15 de Cami</title>
+
+  <meta name="description" content="Invitación 15 de Cami" />
+  <meta property="og:title" content="Invitación 15 de Cami" />
+  <meta property="og:description" content="Invitación 15 de Cami" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maldonadogdr-lgtm.github.io/cammxv/" />
+
+  <style>
+    :root{
+      --bg0:#0b0d12;
+      --bg1:#0a0c11;
+      --pillBg: rgba(255,255,255,.07);
+      --pillBorder: rgba(255,255,255,.12);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.68);
+      --shadow: 0 22px 70px rgba(0,0,0,.55);
+      --radius: 26px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg0), var(--bg1));
+      min-height:100vh;
+    }
+    .wrap{width:min(560px,100%); margin:0 auto; padding:22px 14px 50px}
+    .topbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+    .pill{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:10px 14px;border-radius:999px;
+      border:1px solid var(--pillBorder);
+      background: var(--pillBg);color:var(--muted);
+      font-size:.95rem;font-weight:700;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    .dot{width:10px;height:10px;border-radius:999px;background:#fff}
+    .pill b{color:#fff}
+
+    .cardMain{
+      border-radius:36px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      background:rgba(255,255,255,.04);
+    }
+    .hero{
+      text-align:center;
+      padding:28px 18px;
+      background:linear-gradient(180deg,#7f8082,#5f6062 55%,#2a2c30);
+    }
+    .hero h1{margin:12px 0;font-size:3.6rem;font-weight:900}
+    .hero p{margin:0;color:#eee;font-size:1.15rem}
+
+    .details{padding:16px;background:rgba(0,0,0,.18)}
+    .rows{background:rgba(255,255,255,.05);border-radius:22px}
+    .row{
+      display:grid;grid-template-columns:1fr 1fr;
+      padding:14px;border-top:1px dashed rgba(255,255,255,.15)
+    }
+    .row:first-child{border-top:none}
+    .k{color:#bbb;font-weight:900}
+    .v{text-align:right;font-weight:900}
+
+    .countRow{display:flex;gap:8px;margin-top:12px}
+    .countBox{
+      flex:1;background:rgba(0,0,0,.25);
+      padding:10px;border-radius:16px;text-align:center
+    }
+    .countBox .n{font-size:1.3rem;font-weight:900}
+    .countBox .l{font-size:.7rem;color:#aaa}
+
+    .important{
+      margin-top:12px;padding:12px;
+      background:rgba(255,255,255,.05);
+      border-radius:18px;color:#ccc
+    }
+
+    .btnRow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+    .btn{
+      padding:14px;border-radius:18px;
+      border:none;font-weight:900;
+      background:rgba(255,255,255,.1);
+      color:#fff;text-decoration:none;text-align:center
+    }
+    .confirm{margin-top:12px;display:block}
+
+    .section{margin-top:18px}
+    .map{
+      width:100%;height:320px;border:0;border-radius:18px
+    }
+    .footer{text-align:center;color:#aaa;margin-top:20px;font-size:.9rem}
+
+    #ytPlayer{position:fixed;left:-9999px;top:-9999px}
+  </style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="pill"><span class="dot"></span> Invitación digital · XV</div>
+    <div class="pill">Reservar color: <b>PLATEADO</b></div>
+  </div>
+
+  <div class="cardMain">
+    <div class="hero">
+      <h1>Cami</h1>
+      <p>Te invito a compartir una noche inolvidable ✨</p>
+    </div>
+
+    <div class="details">
+      <div class="rows">
+        <div class="row"><div class="k">Fecha</div><div class="v">20/02/2026</div></div>
+        <div class="row"><div class="k">Horario</div><div class="v">22:00 a 05:00</div></div>
+        <div class="row"><div class="k">Dirección</div><div class="v">Yapeyú 479<br>Bernal</div></div>
+        <div class="row"><div class="k">Dresscode</div><div class="v">Elegante</div></div>
+      </div>
+
+      <div class="countRow">
+        <div class="countBox"><div class="n" id="dd">0</div><div class="l">DÍAS</div></div>
+        <div class="countBox"><div class="n" id="hh">00</div><div class="l">HS</div></div>
+        <div class="countBox"><div class="n" id="mm">00</div><div class="l">MIN</div></div>
+        <div class="countBox"><div class="n" id="ss">00</div><div class="l">SEG</div></div>
+      </div>
+
+      <div class="important">
+        Reservá el color <b>plateado/gris</b> y <b>verde</b> (todos sus tonos, incluido petróleo).
+      </div>
+
+      <div class="btnRow">
+        <a class="btn" href="https://www.google.com/maps?q=-34.706640,-58.280920" target="_blank">Cómo llegar</a>
+        <a class="btn" href="https://wa.me/5491159595434?text=Confirmo%20asistencia%20a%20los%2015%20de%20Cami" target="_blank">Confirmar</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <iframe class="map" src="https://www.google.com/maps?q=-34.706640,-58.280920&z=16&output=embed"></iframe>
+  </div>
+
+  <div class="footer">Hecho con ❤️ para los XV de Cami</div>
+</div>
+
+<div id="ytPlayer"></div>
+
+<script>
+  const startDate = new Date("2026-02-20T22:00:00-03:00");
+  const pad=n=>String(n).padStart(2,"0");
+  function tick(){
+    let d = startDate - new Date();
+    if(d<0)d=0;
+    let s=Math.floor(d/1000);
+    document.getElementById("dd").textContent=Math.floor(s/86400);
+    document.getElementById("hh").textContent=pad(Math.floor(s%86400/3600));
+    document.getElementById("mm").textContent=pad(Math.floor(s%3600/60));
+    document.getElementById("ss").textContent=pad(s%60);
+  }
+  tick(); setInterval(tick,1000);
+
+  let player,started=false;
+  function onYouTubeIframeAPIReady(){
+    player=new YT.Player("ytPlayer",{videoId:"0-p5EbAsxUM",playerVars:{controls:0,playsinline:1}});
+  }
+  document.addEventListener("click",()=>{
+    if(player&&!started){
+      player.seekTo(10,true);
+      player.playVideo();
+      started=true;
+    }
+  },{once:true});
+
+  const tag=document.createElement("script");
+  tag.src="https://www.youtube.com/iframe_api";
+  document.body.appendChild(tag);
+</script>
+
+</body>
+</html>
